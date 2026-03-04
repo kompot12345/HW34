@@ -1,0 +1,1 @@
+{"version":3,"file":"boards.controller.d.ts","sourceRoot":"","sources":["../../src/boards/boards.controller.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,aAAa,EAAE,MAAM,mBAAmB,CAAC;AAClD,OAAO,EAAE,cAAc,EAAE,MAAM,wBAAwB,CAAC;AAExD,qBAEa,gBAAgB;IACf,OAAO,CAAC,MAAM;gBAAN,MAAM,EAAE,aAAa;IAEzC,MAAM,CAAS,GAAG,EAAE,cAAc;;;;;IAElC,OAAO;;;;;;;;;;;CACR"}
